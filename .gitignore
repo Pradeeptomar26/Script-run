@@ -1,0 +1,26 @@
+# Credentials
+.env
+.env.*
+!.env.example
+metabase.ini
+
+# Generated reports
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.zip
+reports/
+brief pulls/
+stage pull/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE and logs
+.idea/
+.vscode/
+*.log
